@@ -38,14 +38,12 @@ body {
     background-color: #FFFFFF;
 }
 
-/* Общий контейнер для выравнивания по центру */
 .container {
     max-width: 1180px;
     margin: 0 auto;
     padding: 0 20px;
 }
 
-/* --- ШАПКА --- */
 .header {
     background-color: #FFFFFF;
     border-bottom: 1px solid #F1F3F5;
@@ -71,7 +69,6 @@ body {
     font-weight: bold;
 }
 
-/* Оранжевый кружок с буквой К */
 .logo-icon {
     width: 34px;
     height: 34px;
@@ -106,7 +103,6 @@ body {
     color: #F26419;
 }
 
-/* Кнопка корзины в меню */
 .nav a.cart-btn {
     background-color: #181C20;
     color: #FFFFFF;
@@ -120,7 +116,6 @@ body {
     color: #FFFFFF;
 }
 
-/* --- 1 БЛОК (HERO) --- */
 .hero {
     position: relative;
     background-color: #FAFAFA;
@@ -131,7 +126,7 @@ body {
 .college-block {
     max-width: 1180px;
     margin: 0 auto;
-    padding-left: 24px; /* Отступ оставляем только слева для текста */
+    padding-left: 24px;
     padding-right: 0;
     display: flex;
     align-items: center;
@@ -155,7 +150,7 @@ body {
 
 .text-content h1 {
      font-family: 'Cormorant Garamond', Georgia, serif;
-  font-size: 54px; /* Шрифты с засечками выглядят компактнее, поэтому чуть увеличиваем */
+  font-size: 54px;
   font-weight: 600;
   line-height: 1.1;
   margin-bottom: 20px;
@@ -194,30 +189,30 @@ body {
 }
 
 .hero-img {
-    width: 50%;          /* Фото занимает ровно правую половину блока */
-    min-height: 420px;   /* Высота блока как на макете */
-    object-fit: cover;   /* Картинка красиво заполняет область без искажений */
-    border-radius: 0;    /* Убираем скругление углов */
+    width: 50%;         
+    min-height: 420px;  
+    object-fit: cover;  
+    border-radius: 0;   
     display: block;
 }
 
 .college-block {
-    max-width: 1180px; /* Ограничивает ширину контента, как на макете */
-    margin: 0 auto;    /* Выравнивает весь блок по центру экрана */
-    padding: 0 40px;   /* Добавляет отступ 40px слева и справа от краев */
+    max-width: 1180px;
+    margin: 0 auto;   
+    padding: 0 40px;  
     display: flex;
     align-items: center;
     justify-content: space-between;
 }
 
-/* Общий контейнер для выравнивания блоков по центру */
+
 .section-container {
   max-width: 1180px;
   margin: 0 auto;
   padding: 0 24px;
 }
 
-/* --- КАТЕГОРИИ --- */
+
 .categories {
   background-color: #FFFFFF;
   padding: 36px 0;
@@ -268,7 +263,7 @@ body {
   color: #6C757D;
 }
 
-/* --- ПОПУЛЯРНЫЕ ТОВАРЫ --- */
+
 .popular-section {
   background-color: #FCE8E8;
   padding: 40px 0 50px 0;
@@ -367,7 +362,6 @@ body {
   background-color: #0D9488;
 }
 
-/* --- ОТЗЫВЫ --- */
 .reviews-list {
   display: flex;
   flex-direction: column;
@@ -411,7 +405,7 @@ body {
   align-items: center;
   gap: 48px;
   padding: 48px 36px;
-  background-color: #f8d6d6; /* Нежно-розовый фон как на макете */
+  background-color: #f8d6d6;
 }
 
 .contact-image {
@@ -450,7 +444,7 @@ body {
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.1em;
-  color: #E11D48; /* Акцентный ягодный оттенок в тон иконкам */
+  color: #E11D48;
 }
 
 .contact-info p {
